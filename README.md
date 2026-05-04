@@ -34,7 +34,7 @@ Download the `.pbix` file and open in Power BI Desktop.
 
 ## 🔗 Links
 
-* GitHub: (Add link)
-* Live Dashboard: (Add Power BI link)
+* GitHub: https://github.com/Bhavikapatl2/Paisabazaar_dashboard_
+
 
 
